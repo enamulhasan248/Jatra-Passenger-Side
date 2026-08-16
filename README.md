@@ -61,7 +61,7 @@ Contributions are welcome! Please follow these steps:
 ## 🐛 Bug Reporting
 Found a bug? Please open an issue in this repository or contact me directly at **enamulhasan248@gmail.com**.
 
-## ollaborators
+## Collaborators
 This project was done as part of the Capstone Project of Four CSE students from East West University.
 1.  Enamul Hasan
 2.  Tanjim Khandoker
